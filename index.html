@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horhanna Almeida — Product Designer</title>
+
+    <script src="./tailwind.config.js"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="./script.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;family=Source+Code+Pro:wght@600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div
+      class="min-h-[1024px] flex flex-col"
+      data-stitch-vh="min-h-[1024px]===min-h-screen"
+    >
+      <!-- Sticky Header -->
+      <header
+        class="sticky top-0 z-40 bg-light-surface/95 border-b border-light-outline-variant/50"
+      >
+        <div
+          class="max-w-6xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md"
+        >
+          <a
+            href="#topo"
+            onclick="
+              event.preventDefault();
+              document
+                .getElementById('topo')
+                .scrollIntoView({ behavior: 'smooth', block: 'start' });
+            "
+            class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:opacity-80 transition-opacity duration-state-change ease-state-change"
+          >
+            <span
+              data-design-text-token="title-lg"
+              class="font-headline text-title-lg tracking-tight"
+              >HORHANNA ALMEIDA</span
+            >
+          </a>
+
+          <nav
+            aria-label="Navegação principal"
+            class="hidden md:flex items-center gap-gutter-xl"
+          >
+            <a
+              href="#projetos"
+              onclick="
+                event.preventDefault();
+                document
+                  .getElementById('projetos')
+                  .scrollIntoView({ behavior: 'smooth', block: 'start' });
+              "
+              class="text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change"
+            >
+              <span
+                data-design-text-token="label-lg"
+                class="font-label text-label-lg"
+                >Projetos</span
+              >
+            </a>
+
+            <a
+              href="#contato"
+              onclick="
+                event.preventDefault();
+                document
+                  .getElementById('contato')
+                  .scrollIntoView({ behavior: 'smooth', block: 'start' });
+              "
+              class="text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change"
+            >
+              <span
+                data-design-text-token="label-lg"
+                class="font-label text-label-lg"
+                >Contato</span
+              >
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="topo" class="flex-1">
+        <!-- Hero Section -->
+        <section
+          class="bg-light-surface-container py-section md:py-32 px-gutter-md md:px-page-margin border-b border-light-outline-variant/50"
+        >
+          <div
+            class="max-w-4xl mx-auto text-center flex flex-col items-center gap-gutter-md"
+          >
+            <img
+              src="./img/Marca/Monograma HA.svg"
+              alt="Monograma HA — Horhanna Almeida"
+              class="h-12 md:h-16 w-auto object-contain"
+            />
+            <!-- COMPONENT: typography-display -->
+            <h1
+              data-component-id="typography-display"
+              data-component-type="typography"
+              data-component-variant="display"
+              data-design-text-token="display-lg"
+              class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface tracking-tight text-balance uppercase"
+            >
+              HORHANNA ALMEIDA.
+            </h1>
+            <div
+              class="w-14 h-1 rounded-full bg-gradient-to-r from-coral-bright to-pink-accent"
+              aria-hidden="true"
+            ></div>
+            <p
+              data-component-id="typography-body"
+              data-component-type="typography"
+              data-component-variant="body"
+              data-design-text-token="body-lg"
+              class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-2xl"
+            >
+              Sou Product Designer com 7+ anos de experiência em produtos
+              digitais.
+            </p>
+
+            <div
+              class="flex flex-wrap items-center justify-center gap-gutter-sm pt-gutter-sm"
+            >
+              <a
+                href="#projetos"
+                onclick="
+                  event.preventDefault();
+                  document
+                    .getElementById('projetos')
+                    .scrollIntoView({ behavior: 'smooth', block: 'start' });
+                "
+                data-component-id="button-primary"
+                data-component-type="button"
+                data-component-variant="primary"
+                class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change"
+              >
+                <span
+                  data-design-text-token="label-lg"
+                  class="font-label text-label-lg"
+                  >Explorar projetos</span
+                >
+                <span
+                  class="material-symbols-outlined text-coral-bright text-title-md"
+                  aria-hidden="true"
+                  >arrow_downward</span
+                >
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sobre Section -->
+        <section
+          id="sobre"
+          class="relative overflow-hidden bg-light-surface-container pt-section px-gutter-md md:px-page-margin"
+        >
+          <img
+            src="https://lh3.googleusercontent.com/aida/ALJJyrDzBHaRFhspWDHQOkRYpD6g6_3nlTtD4Ak38IE7d0vrmkLoqdADokWpttpro8Z-Qy3H2cVUNtWctueSfLpYPPSULtECIGnJ58fSokQKLE7PBoVrB4OsX9aSWzYUb96w6TZlFssNoEQhH78-A8cQs9xilmefQtmum5rvaMXm1bqCR-RNYcFPgz7dm-Wvb67YZt2CmO3yi83kAW7sqzcd5aqMIUjRe-C2dbvRuqSVVEiXsmwpJvMYOMHZxbsD"
+            alt
+            aria-hidden="true"
+            class="pointer-events-none absolute inset-0 w-full h-full object-cover object-bottom"
+          />
+
+          <div
+            class="relative max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end"
+          >
+            <div class="lg:col-span-7 pb-section flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <h2
+                  data-design-text-token="headline-lg"
+                  class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface uppercase tracking-tight"
+                >
+                  SOBRE
+                </h2>
+                <div
+                  class="w-12 h-1 rounded-full bg-gradient-to-r from-coral-bright to-pink-accent"
+                  aria-hidden="true"
+                ></div>
+              </div>
+
+              <h3
+                data-design-text-token="headline-md"
+                class="font-headline text-headline-md text-light-on-surface text-balance"
+              >
+                Transformo cenários complexos em soluções digitais simples,
+                intuitivas e eficientes.
+              </h3>
+
+              <div class="flex flex-col gap-gutter-md max-w-prose">
+                <p
+                  data-component-id="typography-body"
+                  data-component-type="typography"
+                  data-component-variant="body"
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Sou Product Designer, com experiência em Healthtech, Fintech,
+                  Educação, Operações e E-commerce, de plataformas usadas por
+                  +25 mil profissionais de saúde a pagamentos que alcançam +40
+                  milhões de consumidores.
+                </p>
+                <p
+                  data-component-id="typography-body"
+                  data-component-type="typography"
+                  data-component-variant="body"
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Enxergo o design como uma ferramenta estratégica que conecta
+                  pessoas, processos e tecnologia, liderando a intersecção entre
+                  objetivos de negócio, viabilidade técnica e a real necessidade
+                  dos usuários para gerar valor tangível.
+                </p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <!-- COMPONENT: chip-action -->
+                <span
+                  data-component-id="chip-action"
+                  data-component-type="chip"
+                  data-component-variant="action"
+                  class="inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant"
+                >
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md"
+                    >Product Discovery</span
+                  >
+                </span>
+                <span
+                  data-component-id="chip-action"
+                  data-component-type="chip"
+                  data-component-variant="action"
+                  class="inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant"
+                >
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md"
+                    >Product Strategy</span
+                  >
+                </span>
+                <span
+                  data-component-id="chip-action"
+                  data-component-type="chip"
+                  data-component-variant="action"
+                  class="inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant"
+                >
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md"
+                    >UX Research</span
+                  >
+                </span>
+                <span
+                  data-component-id="chip-action"
+                  data-component-type="chip"
+                  data-component-variant="action"
+                  class="inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant"
+                >
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md"
+                    >Interaction Design</span
+                  >
+                </span>
+                <span
+                  data-component-id="chip-action"
+                  data-component-type="chip"
+                  data-component-variant="action"
+                  class="inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant"
+                >
+                  <span
+                    data-design-text-token="label-md"
+                    class="font-label text-label-md"
+                    >Arquitetura da Informação</span
+                  >
+                </span>
+              </div>
+
+              <div class="inline-flex items-center gap-gutter-sm">
+                <a
+                  href="mailto:horhannaa@gmail.com"
+                  class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:text-coral transition-colors duration-state-change ease-state-change"
+                >
+                  <span
+                    data-design-text-token="title-lg"
+                    class="font-headline text-title-lg"
+                    >horhannaa@gmail.com</span
+                  >
+                </a>
+                <button
+                  type="button"
+                  aria-label="Copiar e-mail"
+                  onclick="copyEmail(this)"
+                  class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change"
+                >
+                  <span
+                    class="material-symbols-outlined text-title-md"
+                    aria-hidden="true"
+                    >content_copy</span
+                  >
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex justify-center lg:justify-end">
+              <img
+                src="./img/Retrato/Horhanna Almeida.webp"
+                alt="Retrato de Horhanna Almeida, Product Designer"
+                class="w-full max-w-sm object-contain object-bottom"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section
+          id="projetos"
+          class="bg-light-surface py-section px-gutter-md md:px-page-margin"
+        >
+          <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2
+                data-design-text-token="headline-lg"
+                class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface uppercase tracking-tight"
+              >
+                PROJETOS
+              </h2>
+              <div
+                class="w-12 h-1 rounded-full bg-gradient-to-r from-coral-bright to-pink-accent"
+                aria-hidden="true"
+              ></div>
+            </div>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch"
+            >
+              <!-- Project Card 1: Novo SAC -->
+              <!-- COMPONENT: card-interactive -->
+              <a
+                href="./pages/NovoSac.html"
+                data-component-id="card-interactive"
+                data-component-type="card"
+                data-component-variant="interactive"
+                class="group flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg hover:shadow-md hover:border-light-outline transition-all duration-state-change ease-state-change"
+              >
+                <div
+                  class="bg-light-surface-container-low rounded DEFAULT mb-gutter-lg overflow-hidden aspect-[4/3] flex items-center justify-center"
+                >
+                  <img
+                    src="./img/Novo SAC/Canais do Novo SAC.png"
+                    alt="Mockup do projeto Novo SAC da Ferreira Costa em totem e smartphone"
+                    class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter"
+                  />
+                </div>
+                <header class="mb-gutter-sm">
+                  <h3
+                    data-design-text-token="headline-sm"
+                    class="font-headline text-headline-sm text-light-on-surface"
+                  >
+                    Novo SAC
+                  </h3>
+                  <p
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    Ferreira Costa
+                  </p>
+                </header>
+                <div class="mb-gutter-lg flex-1">
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                  >
+                    Uma experiência de atendimento que conecta o físico ao
+                    digital.
+                  </p>
+                </div>
+                <div
+                  class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface"
+                >
+                  <span data-design-text-token="label-lg">Ver projeto</span>
+                  <span
+                    class="material-symbols-outlined text-coral text-title-md group-hover:translate-x-1 transition-transform duration-state-change ease-state-change"
+                    aria-hidden="true"
+                    >arrow_forward</span
+                  >
+                </div>
+              </a>
+
+              <!-- Project Card 2: Prescritor -->
+              <!-- COMPONENT: card-interactive -->
+              <a
+                href="./pages/prescritor.html"
+                data-component-id="card-interactive"
+                data-component-type="card"
+                data-component-variant="interactive"
+                class="group flex flex-col h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg hover:shadow-md hover:border-light-outline transition-all duration-state-change ease-state-change"
+              >
+                <div
+                  class="bg-light-surface-container-low rounded DEFAULT mb-gutter-lg overflow-hidden aspect-[4/3] flex items-center justify-center"
+                >
+                  <img
+                    src="./img/Prescritor/Telas do Prescritor.png"
+                    alt="Mockup do aplicativo mobile Prescritor TI Saúde do Grupo DPSP"
+                    class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter"
+                  />
+                </div>
+                <header class="mb-gutter-sm">
+                  <h3
+                    data-design-text-token="headline-sm"
+                    class="font-headline text-headline-sm text-light-on-surface"
+                  >
+                    Prescritor
+                  </h3>
+                  <p
+                    data-design-text-token="title-md"
+                    class="font-title text-title-md text-light-on-surface"
+                  >
+                    TI Saúde - Grupo DPSP
+                  </p>
+                </header>
+                <div class="mb-gutter-lg flex-1">
+                  <p
+                    data-design-text-token="body-md"
+                    class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                  >
+                    Da plataforma web à experiência mobile para profissionais de
+                    saúde.
+                  </p>
+                </div>
+                <div
+                  class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface"
+                >
+                  <span data-design-text-token="label-lg">Ver projeto</span>
+                  <span
+                    class="material-symbols-outlined text-coral text-title-md group-hover:translate-x-1 transition-transform duration-state-change ease-state-change"
+                    aria-hidden="true"
+                    >arrow_forward</span
+                  >
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Contact / Footer Section -->
+      <footer
+        id="contato"
+        class="relative overflow-hidden bg-light-surface-container border-t border-light-outline-variant/60 py-section px-gutter-md md:px-page-margin"
+      >
+        <!-- Subtle Golden Ratio geometric line art -->
+
+        <div
+          class="relative max-w-4xl mx-auto text-center flex flex-col items-center gap-gutter-lg"
+        >
+          <div class="flex flex-col items-center gap-gutter-md">
+            <h2
+              data-design-text-token="display-md"
+              class="font-display text-display-md-mobile md:text-display-md text-light-on-surface uppercase tracking-tight text-balance"
+            >
+              VAMOS<br />CONVERSAR?
+            </h2>
+            <div
+              class="w-12 h-1 rounded-full bg-gradient-to-r from-coral-bright to-pink-accent"
+              aria-hidden="true"
+            ></div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-lg">
+            <a
+              href="https://www.behance.net/horhanna"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-light-on-surface hover:text-coral transition-colors duration-state-change ease-state-change"
+            >
+              <span
+                data-design-text-token="label-lg"
+                class="font-label text-label-lg"
+                >LinkedIn</span
+              >
+            </a>
+            <a
+              href="https://www.linkedin.com/in/horhanna-almeida-68542697/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-light-on-surface hover:text-coral transition-colors duration-state-change ease-state-change"
+            >
+              <span
+                data-design-text-token="label-lg"
+                class="font-label text-label-lg"
+                >Behance</span
+              >
+            </a>
+            <!-- COMPONENT: button-primary -->
+            <button
+              data-component-id="button-primary"
+              data-component-type="button"
+              data-component-variant="primary"
+              type="button"
+              onclick="openCvModal()"
+              class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral"
+            >
+              <span
+                data-design-text-token="label-lg"
+                class="font-label text-label-lg"
+                >Baixar CV</span
+              >
+              <span
+                class="material-symbols-outlined text-coral-bright text-title-md"
+                aria-hidden="true"
+                >arrow_forward</span
+              >
+            </button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Interactive CV Preview Modal -->
+    <div
+      id="cv-modal"
+      class="hidden fixed inset-0 z-50 bg-light-primary/60 flex items-center justify-center p-gutter-md"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cv-modal-title"
+    >
+      <div
+        class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-lg w-full p-gutter-xl shadow-lg flex flex-col gap-gutter-lg"
+      >
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div>
+            <h3
+              id="cv-modal-title"
+              data-design-text-token="headline-sm"
+              class="font-headline text-headline-sm text-light-on-surface"
+            >
+              Currículo — Horhanna Almeida
+            </h3>
+            <p
+              data-design-text-token="body-md"
+              class="font-body text-body-md text-light-on-surface-variant"
+            >
+              Product Designer Sênior (7+ anos)
+            </p>
+          </div>
+          <!-- COMPONENT: button-icon -->
+          <button
+            data-component-id="button-icon"
+            data-component-type="button"
+            data-component-variant="icon"
+            type="button"
+            aria-label="Fechar resumo do currículo"
+            onclick="closeCvModal()"
+            class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change"
+          >
+            <span
+              class="material-symbols-outlined text-title-lg"
+              aria-hidden="true"
+              >close</span
+            >
+          </button>
+        </div>
+
+        <div
+          class="flex flex-col gap-gutter-md border-y border-light-outline-variant/60 py-gutter-md"
+        >
+          <div>
+            <p
+              data-design-text-token="label-lg"
+              class="font-label text-label-lg text-light-on-surface"
+            >
+              Experiência em Destaque
+            </p>
+            <p
+              data-design-text-token="body-md"
+              class="font-body text-body-md text-light-on-surface-variant"
+            >
+              Ferreira Costa (Omnichannel &amp; SAC) • TI Saúde — Grupo DPSP
+              (Healthtech, +25 mil profissionais) • Fintech &amp; Pagamentos
+              (+40 milhões de consumidores).
+            </p>
+          </div>
+          <div>
+            <p
+              data-design-text-token="label-lg"
+              class="font-label text-label-lg text-light-on-surface"
+            >
+              Especialidades
+            </p>
+            <p
+              data-design-text-token="body-md"
+              class="font-body text-body-md text-light-on-surface-variant"
+            >
+              Product Discovery, Product Strategy, UX Research, Interaction
+              Design e Arquitetura da Informação.
+            </p>
+          </div>
+          <div>
+            <p
+              data-design-text-token="label-lg"
+              class="font-label text-label-lg text-light-on-surface"
+            >
+              Contato direto
+            </p>
+            <p
+              data-design-text-token="body-md"
+              class="font-body text-body-md text-light-tertiary"
+            >
+              horhannaa@gmail.com
+            </p>
+          </div>
+        </div>
+
+        <div class="flex justify-end gap-gutter-sm">
+          <a
+            href="mailto:horhannaa@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20CV%20-%20Horhanna%20Almeida"
+            class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change"
+          >
+            <span
+              data-design-text-token="label-lg"
+              class="font-label text-label-lg"
+              >Solicitar PDF por e-mail</span
+            >
+            <span
+              class="material-symbols-outlined text-coral-bright text-title-md"
+              aria-hidden="true"
+              >mail</span
+            >
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>

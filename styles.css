@@ -1,0 +1,78 @@
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+nav[aria-label="Navegação principal"] a {
+  position: relative;
+  display: inline-flex;
+}
+
+nav[aria-label="Navegação principal"] a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -6px;
+  left: 0;
+  height: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #FA5B37, #E11D48);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 250ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+nav[aria-label="Navegação principal"] a:hover::after,
+nav[aria-label="Navegação principal"] a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav[aria-label="Navegação principal"] a::after {
+    transition: none;
+  }
+}
+
+button[data-component-id="button-primary"] .material-symbols-outlined {
+  transition: transform 150ms ease-out;
+}
+
+button[data-component-id="button-primary"]:hover .material-symbols-outlined,
+button[data-component-id="button-primary"]:focus-visible .material-symbols-outlined {
+  transform: translateX(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button[data-component-id="button-primary"] .material-symbols-outlined {
+    transition: none;
+  }
+}
+
+span[data-component-id="chip-action"] {
+  transition:
+    background-color 150ms ease-out,
+    border-color 150ms ease-out,
+    color 150ms ease-out;
+}
+
+span[data-component-id="chip-action"]:hover {
+  background-color: #2D3133;
+  border-color: #2D3133;
+  color: #F8F9FC;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  span[data-component-id="chip-action"] {
+    transition: none;
+  }
+}
