@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prescritor — TI Saúde | Horhanna Almeida</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <script src="./tailwind.config.js"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="../script.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;family=Source+Code+Pro:wght@600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div
+      class="min-h-[1024px] flex flex-col"
+      data-stitch-vh="min-h-[1024px]===min-h-screen"
+    >
+      <!-- Sticky Header -->
+      <header
+        class="sticky top-0 z-40 bg-light-surface/95 border-b border-light-outline-variant/50"
+      >
+        <div
+          class="max-w-6xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md"
+        >
+          <a
+            href="../index.html#topo"
+            class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:opacity-80 transition-opacity duration-state-change ease-state-change"
+          >
+            <span
+              data-design-text-token="title-lg"
+              class="font-headline text-title-lg tracking-tight"
+              >HORHANNA ALMEIDA</span
+            >
+          </a>
+
+          <nav
+            aria-label="Navegação principal"
+            class="hidden md:flex items-center gap-gutter-xl"
+          >
+            <a
+              href="../index.html#projetos"
+              aria-current="page"
+              class="text-light-on-surface border-b-2 border-coral-bright py-gutter-xs"
+            >
+              <span
+                data-design-text-token="label-lg"
+                class="font-label text-label-lg"
+                >Projetos</span
+              >
+            </a>
+
+            <a
+              href="../index.html#contato"
+              class="text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change"
+            >
+              <span
+                data-design-text-token="label-lg"
+                class="font-label text-label-lg"
+                >Contato</span
+              >
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="flex-1">
+        <!-- 01 — Capa (from 01-capa-660868.png) -->
+        <section
+          class="bg-light-surface-container py-section px-gutter-md md:px-page-margin border-b border-light-outline-variant/50"
+        >
+          <div
+            class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center"
+          >
+            <div class="md:col-span-4 flex flex-col gap-gutter-xs">
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-light-on-surface-variant uppercase"
+                >TI. SAÚDE - GRUPO DPSP</span
+              >
+              <h1
+                data-design-text-token="headline-lg"
+                class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface uppercase tracking-tight"
+              >
+                PRESCRITOR
+              </h1>
+            </div>
+            <div class="md:col-span-8 flex flex-col gap-gutter-lg">
+              <p
+                data-design-text-token="display-md"
+                class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance"
+              >
+                Da plataforma web à experiência mobile para profissionais de
+                saúde
+              </p>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span
+                  data-design-text-token="label-md"
+                  class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface"
+                  >Product Discovery</span
+                >
+                <span
+                  data-design-text-token="label-md"
+                  class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface"
+                  >Product Strategy</span
+                >
+                <span
+                  data-design-text-token="label-md"
+                  class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface"
+                  >UX Research</span
+                >
+                <span
+                  data-design-text-token="label-md"
+                  class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface"
+                  >UX</span
+                >
+                <span
+                  data-design-text-token="label-md"
+                  class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface"
+                  >UI</span
+                >
+                <span
+                  data-design-text-token="label-md"
+                  class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface"
+                  >Information Architecture</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02 — Contexto & Problema (from 02-contexto-3dce82.png) -->
+        <section
+          class="bg-light-surface py-section px-gutter-md md:px-page-margin"
+        >
+          <div
+            class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center"
+          >
+            <div class="md:col-span-4">
+              <span
+                data-design-text-token="label-sm"
+                class="font-label text-label-sm text-light-secondary uppercase"
+                >CONTEXTO</span
+              >
+            </div>
+            <div class="md:col-span-8 flex flex-col gap-gutter-xl max-w-prose">
+              <div class="flex flex-col gap-gutter-sm">
+                <h2
+                  data-design-text-token="headline-sm"
+                  class="font-headline text-headline-sm text-light-on-surface"
+                >
+                  Uma experiência de prescrição que precisava evoluir para o
+                  mobile
+                </h2>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  O Prescritor TI.Saúde fazia parte de um ecossistema de
+                  soluções digitais voltadas a profissionais de saúde. A
+                  experiência existente era disponibilizada por meio de uma
+                  plataforma web responsiva, desenvolvida com Quasar e Vue.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <span
+                  data-design-text-token="label-sm"
+                  class="font-label text-label-sm text-light-secondary uppercase"
+                  >O PROBLEMA</span
+                >
+                <p
+                  data-design-text-token="title-lg"
+                  class="font-headline text-title-lg text-light-on-surface text-balance"
+                >
+                  Conceber uma experiência mobile própria, considerando os
+                  contextos de uso, as necessidades dos profissionais e a
+                  complexidade dos fluxos clínicos.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 03 — Desafio Mobile (from 03-desafio-mobile-9795f7.png) -->
+        <section
+          class="bg-light-surface-container py-section px-gutter-md md:px-page-margin"
+        >
+          <div class="max-w-5xl mx-auto flex flex-col gap-gutter-sm">
+            <span
+              data-design-text-token="label-sm"
+              class="font-label text-label-sm text-light-on-surface-variant uppercase"
+              >DESAFIO</span
+            >
+            <h2
+              data-design-text-token="display-md"
+              class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance max-w-3xl"
+            >
+              Como transformar uma plataforma web em uma experiência mobile mais
+              simples e funcional?
+            </h2>
+          </div>
+        </section>
+
+        <!-- 04 — Descoberta (from 04-descoberta-6600d1.png) -->
+        <section
+          class="bg-light-surface py-section px-gutter-md md:px-page-margin"
+        >
+          <div
+            class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center"
+          >
+            <div class="md:col-span-4">
+              <span
+                data-design-text-token="label-sm"
+                class="font-label text-label-sm text-light-secondary uppercase"
+                >DESCOBERTA</span
+              >
+            </div>
+            <div class="md:col-span-8 flex flex-col gap-gutter-md max-w-prose">
+              <h2
+                data-design-text-token="headline-sm"
+                class="font-headline text-headline-sm text-light-on-surface"
+              >
+                Entender a rotina dos profissionais para identificar
+                oportunidades de evolução
+              </h2>
+              <p
+                data-design-text-token="body-md"
+                class="font-body text-body-md text-light-on-surface-variant text-pretty"
+              >
+                A etapa de descoberta combinou conversas com stakeholders,
+                profissionais de saúde e análise contínua dos canais de feedback
+                do produto.
+              </p>
+              <p
+                data-design-text-token="body-md"
+                class="font-body text-body-md text-light-on-surface-variant text-pretty"
+              >
+                Foram consideradas diferentes perspectivas:
+              </p>
+              <ul
+                class="list-disc pl-gutter-lg flex flex-col gap-gutter-xs text-light-on-surface-variant"
+              >
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  <strong class="text-light-on-surface">Grupo DPSP:</strong>
+                  conversas com gestores, responsáveis pelo negócio e
+                  stakeholders.
+                </li>
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  <strong class="text-light-on-surface"
+                    >Hospital das Clínicas:</strong
+                  >
+                  troca com a diretora-geral de residência e médicos residentes.
+                </li>
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  <strong class="text-light-on-surface">Usuários:</strong>
+                  escuta de profissionais que utilizavam o produto, incluindo
+                  residentes e estudantes de medicina com acesso a uma
+                  modalidade de preço reduzido.
+                </li>
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  <strong class="text-light-on-surface"
+                    >Feedback contínuo:</strong
+                  >
+                  acompanhamento de NPS, Reclame Aqui, redes sociais, avaliações
+                  nas lojas de aplicativos e relatos encaminhados pelo time de
+                  Customer Success.
+                </li>
+              </ul>
+              <p
+                data-design-text-token="body-md"
+                class="font-body text-body-md text-light-on-surface-variant text-pretty pt-gutter-xs"
+              >
+                O acompanhamento dos indicadores e relatos permitiu identificar
+                problemas recorrentes de operação, usabilidade e responsividade,
+                além de orientar oportunidades de melhoria.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 05 — Callout (from 05-o-acompanhamento-dos-indicadores-e-re-4bac7e.png) -->
+        <section
+          class="bg-light-surface-container py-section px-gutter-md md:px-page-margin"
+        >
+          <div class="max-w-5xl mx-auto">
+            <p
+              data-design-text-token="headline-md"
+              class="font-headline text-headline-md text-light-on-surface text-balance max-w-3xl"
+            >
+              O acompanhamento dos indicadores e relatos permitiu identificar
+              problemas recorrentes de operação, usabilidade e responsividade,
+              além de orientar oportunidades de melhoria.
+            </p>
+          </div>
+        </section>
+
+        <!-- 06 — Arquitetura da Informação (from 06-arquitetura-9c1b54.png) -->
+        <section
+          class="bg-light-surface py-section px-gutter-md md:px-page-margin"
+        >
+          <div
+            class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center"
+          >
+            <div class="md:col-span-4">
+              <span
+                data-design-text-token="label-sm"
+                class="font-label text-label-sm text-light-secondary uppercase"
+                >ARQUITETURA DA INFORMAÇÃO</span
+              >
+            </div>
+            <div class="md:col-span-8 flex flex-col gap-gutter-md max-w-prose">
+              <h2
+                data-design-text-token="headline-sm"
+                class="font-headline text-headline-sm text-light-on-surface"
+              >
+                Reorganizar funcionalidades e estruturar jornadas clínicas
+              </h2>
+              <p
+                data-design-text-token="body-md"
+                class="font-body text-body-md text-light-on-surface-variant text-pretty"
+              >
+                Com base nos aprendizados da descoberta, trabalhei na
+                organização das funcionalidades, na hierarquia das informações e
+                no mapeamento das jornadas.
+              </p>
+              <p
+                data-design-text-token="body-md"
+                class="font-body text-body-md text-light-on-surface-variant text-pretty"
+              >
+                O trabalho envolveu:
+              </p>
+              <ul
+                class="list-disc pl-gutter-lg flex flex-col gap-gutter-xs text-light-on-surface-variant"
+              >
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  Estruturação da arquitetura da informação.
+                </li>
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  Mapeamento de fluxos de navegação e jornadas.
+                </li>
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  Definição da estrutura e do conteúdo das telas.
+                </li>
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  Identificação de regras de negócio e exceções.
+                </li>
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  Reestruturação de funcionalidades existentes.
+                </li>
+                <li
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md"
+                >
+                  Criação de fluxos para novas funcionalidades.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 07 — Objetivo (from 07-objetivo-4cdb03.png) -->
+        <section
+          class="bg-light-surface-container py-section px-gutter-md md:px-page-margin"
+        >
+          <div class="max-w-5xl mx-auto flex flex-col gap-gutter-sm">
+            <span
+              data-design-text-token="label-sm"
+              class="font-label text-label-sm text-light-on-surface-variant uppercase"
+              >OBJETIVO</span
+            >
+            <h2
+              data-design-text-token="display-md"
+              class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance max-w-3xl"
+            >
+              Tornar a experiência mais coerente, reduzindo a complexidade de
+              navegação e facilitando o acesso às principais atividades do
+              profissional.
+            </h2>
+          </div>
+        </section>
+
+        <!-- 08 — Solução e Funcionalidades (from 08-soluc-a-o-e-funcionalidades-2fe20b.png) -->
+        <section
+          class="bg-light-surface py-section px-gutter-md md:px-page-margin"
+        >
+          <div class="max-w-5xl mx-auto flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm max-w-prose">
+              <span
+                data-design-text-token="label-sm"
+                class="font-label text-label-sm text-light-secondary uppercase"
+                >SOLUÇÃO</span
+              >
+              <p
+                data-design-text-token="body-md"
+                class="font-body text-body-md text-light-on-surface-variant text-pretty"
+              >
+                A nova experiência foi concebida considerando os diferentes
+                momentos de interação entre profissional e paciente, reunindo
+                funcionalidades clínicas e administrativas em um único
+                aplicativo. Entre os recursos contemplados estavam:
+              </p>
+            </div>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch"
+            >
+              <article
+                class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full"
+              >
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-secondary text-title-lg"
+                    aria-hidden="true"
+                    >clinical_notes</span
+                  >
+                  <h3
+                    data-design-text-token="title-lg"
+                    class="font-headline text-title-lg text-light-on-surface"
+                  >
+                    Prontuário e identificação do paciente
+                  </h3>
+                </div>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Consulta de registros existentes ou criação de um novo
+                  prontuário, com informações de identificação, queixas e
+                  medicamentos utilizados.
+                </p>
+              </article>
+
+              <article
+                class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full"
+              >
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-secondary text-title-lg"
+                    aria-hidden="true"
+                    >prescriptions</span
+                  >
+                  <h3
+                    data-design-text-token="title-lg"
+                    class="font-headline text-title-lg text-light-on-surface"
+                  >
+                    Prescrição e documentos clínicos
+                  </h3>
+                </div>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Emissão de prescrições de medicamentos, atestados e
+                  declarações.
+                </p>
+              </article>
+
+              <article
+                class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full"
+              >
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-secondary text-title-lg"
+                    aria-hidden="true"
+                    >verified_user</span
+                  >
+                  <h3
+                    data-design-text-token="title-lg"
+                    class="font-headline text-title-lg text-light-on-surface"
+                  >
+                    Segurança medicamentosa
+                  </h3>
+                </div>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Análise de possíveis interações entre medicamentos,
+                  considerando as informações registradas do paciente.
+                </p>
+              </article>
+
+              <article
+                class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full"
+              >
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-secondary text-title-lg"
+                    aria-hidden="true"
+                    >monitor_heart</span
+                  >
+                  <h3
+                    data-design-text-token="title-lg"
+                    class="font-headline text-title-lg text-light-on-surface"
+                  >
+                    Acompanhamento de saúde
+                  </h3>
+                </div>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Consulta e análise de exames e indicadores de saúde, como
+                  pressão arterial e glicemia.
+                </p>
+              </article>
+
+              <article
+                class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full"
+              >
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-secondary text-title-lg"
+                    aria-hidden="true"
+                    >calendar_month</span
+                  >
+                  <h3
+                    data-design-text-token="title-lg"
+                    class="font-headline text-title-lg text-light-on-surface"
+                  >
+                    Agendamento
+                  </h3>
+                </div>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Funcionalidade para agendamento de atendimentos.
+                </p>
+              </article>
+
+              <article
+                class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full"
+              >
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-secondary text-title-lg"
+                    aria-hidden="true"
+                    >local_pharmacy</span
+                  >
+                  <h3
+                    data-design-text-token="title-lg"
+                    class="font-headline text-title-lg text-light-on-surface"
+                  >
+                    Integração com farmácias
+                  </h3>
+                </div>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Direcionamento para unidades das redes Drogaria São Paulo e
+                  Drogarias Pacheco, conectando a experiência digital ao
+                  ecossistema de serviços do Grupo DPSP.
+                </p>
+              </article>
+
+              <article
+                class="md:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full"
+              >
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <span
+                    class="material-symbols-outlined text-light-secondary text-title-lg"
+                    aria-hidden="true"
+                    >workspace_premium</span
+                  >
+                  <h3
+                    data-design-text-token="title-lg"
+                    class="font-headline text-title-lg text-light-on-surface"
+                  >
+                    Certificados digitais
+                  </h3>
+                </div>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Gerenciamento de certificados digitais, incluindo opções como
+                  A1, BirdID e VIDaaS.
+                </p>
+              </article>
+            </div>
+
+            <!-- 09 — Peças de divulgação (from 09-pec-as-de-divulgac-a-o-do-aplicativo-6e3ed6.png) -->
+            <div
+              class="rounded-md overflow-hidden border border-light-outline-variant/60"
+            >
+              <img
+                src="../img/Prescritor/propaganda.webp"
+                alt="Peças de divulgação do aplicativo TI.Saúde"
+                class="w-full object-cover"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- 10 — Design de Experiência (from 10-design-de-experie-ncia-27b837.png) -->
+        <section
+          class="bg-light-surface py-section px-gutter-md md:px-page-margin border-t border-light-outline-variant/50"
+        >
+          <div class="max-w-5xl mx-auto flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <span
+                data-design-text-token="label-sm"
+                class="font-label text-label-sm text-light-secondary uppercase"
+                >DESIGN DE EXPERIÊNCIA</span
+              >
+              <h2
+                data-design-text-token="headline-sm"
+                class="font-headline text-headline-sm text-light-on-surface"
+              >
+                Do fluxo à interface: decisões orientadas pelo contexto de uso
+              </h2>
+              <p
+                data-design-text-token="body-md"
+                class="font-body text-body-md text-light-on-surface-variant text-pretty"
+              >
+                A partir da arquitetura e dos fluxos definidos, trabalhei na
+                construção da experiência mobile, traduzindo regras de negócio e
+                necessidades dos usuários em interfaces e interações.
+              </p>
+              <p
+                data-design-text-token="body-md"
+                class="font-body text-body-md text-light-on-surface-variant text-pretty"
+              >
+                O processo contemplou a elaboração de jornadas, protótipos,
+                estruturação das telas, organização dos conteúdos e definição
+                dos estados e comportamentos das funcionalidades.
+              </p>
+              <p
+                data-design-text-token="body-md"
+                class="font-body text-body-md text-light-on-surface-variant text-pretty"
+              >
+                A colaboração com Product Owner, Product Manager,
+                desenvolvimento e UX/UI foi importante para alinhar as decisões
+                de experiência às necessidades do negócio e às possibilidades de
+                implementação.
+              </p>
+            </div>
+
+            <!-- 11 — Divulgação App Store (from 11-divulgac-a-o-pec-as-para-app-store-d4df58.png) -->
+            <div
+              class="rounded-md overflow-hidden border border-light-outline-variant/60"
+            >
+              <img
+              src="../img/Prescritor/propaganda2.webp"
+                alt="Peças para App Store mostrando as telas finais do aplicativo Prescritor TI Saúde"
+                class="w-full object-cover"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- 12 & 13 — Resultados e Aprendizados (from 12-resultados-1d66a8.png & 13-aprendizados-36e4ab.png) -->
+        <section
+          class="bg-light-surface-container-low py-section px-gutter-md md:px-page-margin border-t border-light-outline-variant/50"
+        >
+          <div class="max-w-5xl mx-auto flex flex-col gap-section">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+              <div class="md:col-span-4">
+                <span
+                  data-design-text-token="label-sm"
+                  class="font-label text-label-sm text-light-secondary uppercase"
+                  >RESULTADOS</span
+                >
+              </div>
+              <div
+                class="md:col-span-8 flex flex-col gap-gutter-md max-w-prose"
+              >
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  O projeto resultou no lançamento do aplicativo Prescritor
+                  TI.Saúde, ampliando o acesso às funcionalidades do produto por
+                  meio de uma experiência mobile.
+                </p>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Durante o período de atuação, o NPS que inicialmente
+                  apresentava predominância de detratores evoluiu para uma
+                  classificação de passivos.
+                </p>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Esse indicador foi acompanhado em conjunto com outros canais
+                  de feedback, sem atribuir a mudança a uma única iniciativa.
+                </p>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Com o lançamento, as avaliações nas lojas de aplicativos
+                  também passaram a integrar a rotina de acompanhamento da
+                  experiência.
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+              <div class="md:col-span-4">
+                <span
+                  data-design-text-token="label-sm"
+                  class="font-label text-label-sm text-light-secondary uppercase"
+                  >APRENDIZADOS</span
+                >
+              </div>
+              <div
+                class="md:col-span-8 flex flex-col gap-gutter-md max-w-prose"
+              >
+                <h3
+                  data-design-text-token="headline-sm"
+                  class="font-headline text-headline-sm text-light-on-surface"
+                >
+                  Product Design em um produto com múltiplas jornadas e regras
+                  clínicas
+                </h3>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  O projeto reforçou a importância de compreender o contexto de
+                  uso antes de definir soluções de interface.
+                </p>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Em produtos de saúde, a experiência precisa equilibrar
+                  clareza, acessibilidade à informação, regras de negócio e
+                  segurança na interação com dados clínicos.
+                </p>
+                <p
+                  data-design-text-token="body-md"
+                  class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                >
+                  Mais do que adaptar uma plataforma para o mobile, o trabalho
+                  envolveu reorganizar jornadas e estruturar uma experiência
+                  capaz de conectar profissionais, pacientes, informações
+                  clínicas e serviços.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Próximo Projeto Footer -->
+      <footer
+        id="contato"
+        class="bg-light-surface-container border-t border-light-outline-variant/60 py-gutter-xl px-gutter-md md:px-page-margin"
+      >
+        <div
+          class="max-w-5xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-lg"
+        >
+          <div class="flex flex-col gap-gutter-xs">
+            <span
+              data-design-text-token="label-sm"
+              class="font-label text-label-sm text-light-on-surface-variant uppercase"
+              >PRÓXIMO PROJETO</span
+            >
+            <h2
+              data-design-text-token="headline-sm"
+              class="font-headline text-headline-sm text-light-on-surface"
+            >
+              Novo SAC — Ferreira Costa
+            </h2>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <a
+            href="./NovoSac.html"
+            data-component-id="button-primary"
+            data-component-type="button"
+            data-component-variant="primary"
+            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral"
+          >
+            <span
+              data-design-text-token="label-lg"
+              class="font-label text-label-lg"
+              >Ver Novo SAC</span
+            >
+            <span
+              class="material-symbols-outlined text-coral-bright text-title-md"
+              aria-hidden="true"
+              >arrow_forward</span
+            >
+          </a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
